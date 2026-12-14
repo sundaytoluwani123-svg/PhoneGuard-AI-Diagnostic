@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offline — PhoneGuard AI Diagnostic</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #090d16;
+        color: #ffffff;
+        font-family: system-ui, -apple-system, sans-serif;
+        padding: 24px;
+      }
+      .card {
+        max-width: 420px;
+        background: #131d2b;
+        border: 1px solid rgba(56, 189, 248, 0.25);
+        border-radius: 20px;
+        padding: 28px;
+        text-align: center;
+      }
+      h1 {
+        margin: 12px 0 8px;
+        font-size: 20px;
+      }
+      p {
+        color: #94a3b8;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      button {
+        margin-top: 18px;
+        background: #38bdf8;
+        color: #090d16;
+        border: 0;
+        border-radius: 12px;
+        padding: 12px 20px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <svg width="56" height="56" viewBox="0 0 512 512" fill="none" style="margin: 0 auto; display: block">
+        <path
+          d="M256 64L104 128V248C104 347.2 168.8 438.4 256 464C343.2 438.4 408 347.2 408 248V128L256 64Z"
+          fill="#131D2B"
+          stroke="#00E5FF"
+          stroke-width="22"
+        />
+        <rect x="196" y="152" width="120" height="204" rx="20" fill="#090D16" stroke="#38BDF8" stroke-width="14" />
+      </svg>
+      <h1>You are currently offline</h1>
+      <p>
+        PhoneGuard core diagnostics, local sensors, and saved scan history work offline. Reconnect to sync cloud backups
+        or run speed tests.
+      </p>
+      <button onclick="window.location.href='/'">Open Local Dashboard</button>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,2 @@
+-keep class com.phoneguard.diagnostic.** { *; }
+-dontwarn com.getcapacitor.**

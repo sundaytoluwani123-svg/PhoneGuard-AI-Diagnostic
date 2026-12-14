@@ -1,0 +1,6 @@
+{
+  "name": "PhoneGuard AI Diagnostic",
+  "description": "Intelligent smartphone diagnostic, live hardware sensor lab, and early-warning health platform. Predict. Diagnose. Prevent.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
